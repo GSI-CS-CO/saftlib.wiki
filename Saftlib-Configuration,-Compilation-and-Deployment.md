@@ -4,7 +4,7 @@
 
 **Getting Interface documentation**
 
-You need to install:
+You need to have installed the following packages:
 
 * docbook-utils
 * libglib2.0-dev
