@@ -1,7 +1,10 @@
-# Saftlib Configuration, Compilation and Deployment
+## Saftlib Configuration, Compilation and Deployment
 
-## Configuration
+### Configuration
 
-### Getting Interface documentation
+**Getting Interface documentation**
+
 You need to install:
-docbook-utils and libglib2.0-dev
+
+* docbook-utils
+* libglib2.0-dev
