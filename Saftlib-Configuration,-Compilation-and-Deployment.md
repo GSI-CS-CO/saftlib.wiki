@@ -1,6 +1,6 @@
-## Saftlib Configuration, Compilation and Deployment
+# Saftlib Configuration, Compilation and Deployment
 
-### Configuration
+## Configuration
 
 **Getting Interface documentation**
 
@@ -9,6 +9,9 @@ You need to have installed the following packages (debian) before you configure 
 * docbook-utils
 * libglib2.0-dev
 
-### Compilation
+## Compilation
 
-### Deployment
+0. Check out saftlib (git clone https://github.com/GSI-CS-CO/saftlib.git)
+1. Run autogen: `./autogen.sh`
+
+## Deployment
