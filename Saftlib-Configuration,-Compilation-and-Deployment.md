@@ -23,7 +23,3 @@ You need to have installed the following packages (debian) before you configure 
 ## Deployment
 
 1. Create a tar-ball for your target system: `make dist`
-
-## Start saftlib
-
-1. Example: `sudo /usr/sbin/saftd exploder5a:dev/wbm0` (in case you used the shown configure arguments)
