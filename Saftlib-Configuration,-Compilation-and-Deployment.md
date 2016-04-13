@@ -31,11 +31,9 @@ You need to have installed the following packages (debian) before you configure 
 (La)TeX applications often fail with this error when you’ve been playing with the configuration, or have just installed a new version. 
 
 Solution: 
-1. `fmtutil --all`
-
-2. `make clean`
-
-3. `make`
+1. $_ `fmtutil --all`
+2. $_ `make clean`
+3. $_ `make`
 
 Resources:
 * http://www.tex.ac.uk/FAQ-formatstymy.html
@@ -45,9 +43,8 @@ Resources:
 You need to use the compilation flag for C++ 11
 
 Solution:
-1. `./configure CPPFLAGS=-std=c++11`
-
-2. `make`
+1. $_ `./configure CPPFLAGS=-std=c++11`
+2. $_ `make`
 
 Resources:
 * https://github.com/GSI-CS-CO/saftlib/issues/2
