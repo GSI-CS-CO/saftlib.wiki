@@ -32,7 +32,9 @@ You need to have installed the following packages (debian) before you configure 
 
 Solution: 
 1. `fmtutil --all`
+
 2. `make clean`
+
 3. `make`
 
 Resources:
@@ -44,6 +46,7 @@ You need to use the compilation flag for C++ 11
 
 Solution:
 1. `./configure CPPFLAGS=-std=c++11`
+
 2. `make`
 
 Resources:
