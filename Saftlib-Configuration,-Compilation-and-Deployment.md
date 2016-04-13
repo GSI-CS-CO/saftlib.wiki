@@ -31,7 +31,7 @@ You need to have installed the following packages (debian) before you configure 
 (La)TeX applications often fail with this error when you’ve been playing with the configuration, or have just installed a new version. 
 
 Solution:
-  fmtutil --all
-  make
+`fmtutil --all
+make`
 
 See http://www.tex.ac.uk/FAQ-formatstymy.html
