@@ -30,15 +30,21 @@ You need to have installed the following packages (debian) before you configure 
 
 (La)TeX applications often fail with this error when you’ve been playing with the configuration, or have just installed a new version. 
 
-Solution: `fmtutil --all; make clean; make`
+Solution: 
+1. `fmtutil --all`
+2. `make clean`
+3. `make`
 
 Resources:
 * http://www.tex.ac.uk/FAQ-formatstymy.html
 
 ### Compilation: #error This file requires compiler and library support for the ISO C+ #error This file requires compiler and library support
 
+You need to use the compilation flag for C++ 11
+
 Solution:
-You need to use the compilation flag for C++ 11: `./configure CPPFLAGS=-std=c++11`
+1. `./configure CPPFLAGS=-std=c++11`
+2. `make`
 
 Resources:
 * https://github.com/GSI-CS-CO/saftlib/issues/2
