@@ -57,6 +57,7 @@ Consider adjusting the PKG_CONFIG_PATH environment variable if you
 installed software in a non-standard prefix.
 
 Solution:
+
 1. $_ `export PKG_CONFIG_PATH=/usr/local/lib/pkgconfig`
 
 Resources:
