@@ -16,7 +16,7 @@ You need to have installed the following packages (debian) before you configure 
 3. Run autogen: `./autogen.sh`
 4. Run configure: `/configure` (important arguments may be: --prefix=/usr --sysconfdir=/etc)
 
-## Install locally
+## Install Locally
 
 1. Install: `make install`
 
@@ -24,7 +24,7 @@ You need to have installed the following packages (debian) before you configure 
 
 1. Create a tar-ball for your target system: `make dist`
 
-## Known problems
+## Known Problems
 
 ### Compilation: Fatal format file error; I'm stymied
 
@@ -34,3 +34,11 @@ Solution: `fmtutil --all; make clean; make`
 
 Resources:
 * http://www.tex.ac.uk/FAQ-formatstymy.html
+
+### Compilation: #error This file requires compiler and library support for the ISO C+ #error This file requires compiler and library support
+
+Solution:
+You need to use the compilation flag for C++ 11: `./configure CPPFLAGS=-std=c++11`
+
+Resources:
+* https://github.com/GSI-CS-CO/saftlib/issues/2
