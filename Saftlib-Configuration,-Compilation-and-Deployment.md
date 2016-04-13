@@ -32,6 +32,7 @@ You need to have installed the following packages (debian) before you configure 
 
 Solution:
 `fmtutil --all`
+
 `make`
 
 See http://www.tex.ac.uk/FAQ-formatstymy.html
