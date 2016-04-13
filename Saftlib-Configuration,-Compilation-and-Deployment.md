@@ -62,3 +62,16 @@ Solution:
 
 Resources:
 * https://github.com/GSI-CS-CO/saftlib/issues/1
+
+### Application: "Unable to acquire name---dbus saftlib.conf installed?"
+
+If you tried to start the saftlib daemon (i.e. saftd baseboard:dev/wbm0) and this error occurs make sure saftlib.conf is placed in the right directory.
+
+Solution (Debian-based distribution):
+
+By default the saftlib.conf is copied to "/usr/local/etc/dbus-1/system.d/", but Debian is expecting the file in "/etc/dbus-1/system.d/".
+
+1. $_ `./configure --prefix=/usr --sysconfdir=/etc`
+2. $_ `make install`
+
+You should now find the file in "/etc/dbus-1/system.d/".
