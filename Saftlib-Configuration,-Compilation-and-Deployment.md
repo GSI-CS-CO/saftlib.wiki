@@ -26,7 +26,7 @@ You need to have installed the following packages (debian) before you configure 
 
 ## Known Problems
 
-### Compilation: Fatal format file error; I'm stymied
+### Compilation: "Fatal format file error; I'm stymied"
 
 (La)TeX applications often fail with this error when you’ve been playing with the configuration, or have just installed a new version. 
 
@@ -39,7 +39,7 @@ Solution:
 Resources:
 * http://www.tex.ac.uk/FAQ-formatstymy.html
 
-### Compilation: #error This file requires compiler and library support for the ISO C+ #error This file requires compiler and library support
+### Compilation: "#error This file requires compiler and library support for the ISO C+ #error This file requires compiler and library support"
 
 You need to use the compilation flag for C++ 11
 
@@ -50,3 +50,14 @@ Solution:
 
 Resources:
 * https://github.com/GSI-CS-CO/saftlib/issues/2
+
+### Compilation: "configure: error: Package requirements (etherbone >= 0.1) were not met: No package 'etherbone' found"
+
+Consider adjusting the PKG_CONFIG_PATH environment variable if you
+installed software in a non-standard prefix.
+
+Solution:
+1. $_ `export PKG_CONFIG_PATH=/usr/local/lib/pkgconfig`
+
+Resources:
+* https://github.com/GSI-CS-CO/saftlib/issues/1
