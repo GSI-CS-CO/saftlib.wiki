@@ -44,6 +44,7 @@ Resources:
 "pkg-config" is missig.
 
 Solution:
+
 1. $_ sudo apt-get install pkg-config
 2. $_ export PKG_CONFIG_PATH=/usr/local/lib/pkgconfig
 
