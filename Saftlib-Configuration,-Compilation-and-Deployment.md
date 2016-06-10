@@ -45,8 +45,8 @@ Resources:
 
 Solution:
 
-1. $_ sudo apt-get install pkg-config
-2. $_ export PKG_CONFIG_PATH=/usr/local/lib/pkgconfig
+1. $_ `sudo apt-get install pkg-config`
+2. $_ `export PKG_CONFIG_PATH=/usr/local/lib/pkgconfig`
 
 ### Compilation: "#error This file requires compiler and library support for the ISO C+ #error This file requires compiler and library support"
 
