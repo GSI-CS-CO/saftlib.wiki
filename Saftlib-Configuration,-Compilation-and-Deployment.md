@@ -39,6 +39,14 @@ Solution:
 Resources:
 * http://www.tex.ac.uk/FAQ-formatstymy.html
 
+### Compilation: "Error message: ./configure: line 16708: syntax error near unexpected token `0.23' ./configure: line 16708: `PKG_PROG_PKG_CONFIG(0.23)'"
+
+"pkg-config" is missig.
+
+Solution:
+1. $_ sudo apt-get install pkg-config
+2. $_ export PKG_CONFIG_PATH=/usr/local/lib/pkgconfig
+
 ### Compilation: "#error This file requires compiler and library support for the ISO C+ #error This file requires compiler and library support"
 
 You need to use the compilation flag for C++ 11
