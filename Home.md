@@ -1,1 +1,1 @@
-Welcome to the saftlib wiki!
+--MOVED TO SAFTLIB/DOC--
